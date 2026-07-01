@@ -1,0 +1,7 @@
+name: 'BDGate Payment Gateway'
+type: module
+description: 'Accept bKash, Nagad, Rocket and all Bangladesh MFS payments via BDGate.'
+core_version_requirement: ^9 || ^10
+package: Commerce (contrib)
+dependencies:
+  - commerce:commerce_payment

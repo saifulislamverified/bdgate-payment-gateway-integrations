@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <payment>
+            <bdgate>
+                <active>1</active>
+                <model>BDGate\PaymentGateway\Model\Payment\BDGate</model>
+                <title>bKash / Nagad / Rocket (BDGate)</title>
+                <order_status>pending</order_status>
+                <api_key></api_key>
+            </bdgate>
+        </payment>
+    </default>
+</config>

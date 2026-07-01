@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="vmpayment" method="upgrade">
+    <name>BDGate Payment Gateway for VirtueMart</name>
+    <author>BDGate</author>
+    <version>1.0.0</version>
+    <description>Accept bKash, Nagad, Rocket and all Bangladesh MFS payments via BDGate.</description>
+    <files>
+        <filename plugin="bdgate">bdgate.php</filename>
+    </files>
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field name="api_key" type="text" label="API Key"
+                    description="Get from my.bdgate.net → Developers → API Keys (starts with bd_live_...)" />
+            </fieldset>
+        </fields>
+    </config>
+</extension>

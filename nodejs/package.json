@@ -1,0 +1,11 @@
+{
+  "name": "bdgate",
+  "version": "1.0.0",
+  "description": "Official BDGate Payment Gateway SDK for Node.js",
+  "main": "index.js",
+  "author": "BDGate <support@bdgate.net> (https://bdgate.net)",
+  "license": "MIT",
+  "keywords": ["bdgate", "bkash", "nagad", "rocket", "payment", "bangladesh"],
+  "engines": { "node": ">=14" },
+  "dependencies": {}
+}

@@ -1,0 +1,48 @@
+{{ header }}
+<div id="content">
+  <div class="page-header">
+    <div class="container-fluid">
+      <h1>BDGate Payment Gateway</h1>
+    </div>
+  </div>
+  <div class="container-fluid">
+    <form action="{{ action }}" method="post" class="form-horizontal">
+      <div class="panel panel-default">
+        <div class="panel-heading"><h3>Settings</h3></div>
+        <div class="panel-body">
+          <div class="form-group required">
+            <label class="col-sm-2 control-label">API Key</label>
+            <div class="col-sm-10">
+              <input type="password" name="payment_bdgate_api_key" value="{{ payment_bdgate_api_key }}" class="form-control" />
+              <span class="help-block">Get from <a href="https://my.bdgate.net" target="_blank">my.bdgate.net → Developers → API Keys</a></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="col-sm-2 control-label">Status</label>
+            <div class="col-sm-10">
+              <select name="payment_bdgate_status" class="form-control">
+                <option value="1" {% if payment_bdgate_status %}selected{% endif %}>Enabled</option>
+                <option value="0" {% if not payment_bdgate_status %}selected{% endif %}>Disabled</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="col-sm-2 control-label">Sort Order</label>
+            <div class="col-sm-10">
+              <input type="text" name="payment_bdgate_sort_order" value="{{ payment_bdgate_sort_order }}" class="form-control" />
+            </div>
+          </div>
+        </div>
+        <div class="panel-footer">
+          <div class="row">
+            <div class="col-sm-6">
+              <button type="submit" class="btn btn-primary">Save</button>
+              <a href="{{ cancel }}" class="btn btn-default">Cancel</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </form>
+  </div>
+</div>
+{{ footer }}
